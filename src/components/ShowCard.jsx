@@ -1,5 +1,5 @@
 import "./ShowCard.css";
-function ShowCard({ show }) {
+function ShowCard({ show, compact = false }) {
   return (
     <article className="show-card">
       {show.posterUrl ? (
@@ -12,7 +12,7 @@ function ShowCard({ show }) {
         <div className="show-card_placeholder">No poster</div>
       )}
       <h3 className="show-card_title">{show.title}</h3>
-      <p className="show-card_summary">{show.summary}</p>
+      {!compact && <p className="show-card_summary">{show.summary}</p>}
 
       <p className="show-card_year">
         {show.premiered ? show.premiered.slice(0, 4) : "TBA"}

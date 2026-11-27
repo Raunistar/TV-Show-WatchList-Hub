@@ -1,0 +1,8 @@
+.show-row_list {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+}
+.show-row_list > * {
+  flex: 0 0 160px;
+}
