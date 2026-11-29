@@ -1,3 +1,42 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.5rem;
+  background: #141414;
+  border-bottom: 1px solid #222;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.app-logo {
+  color: #e50914;
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.right-side {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.right-side a {
+  color: #b3b3b3;
+  text-decoration: none;
+  padding-bottom: 4px;
+  border-bottom: 2px solid transparent;
+}
+
+.right-side a:hover {
+  color: white;
+}
+.navbar .search-bar {
+  flex: 1;
+  max-width: 400px;
+  margin: 0 1.5rem;
+}
 .navbar a.active {
   color: white;
   border-bottom: 2px solid #e50914;

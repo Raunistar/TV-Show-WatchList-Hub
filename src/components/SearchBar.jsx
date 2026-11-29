@@ -2,7 +2,9 @@ import "./SearchBar.css";
 function SearchBar({ value, onChange }) {
   return (
     <section className="search-bar">
-      <label htmlFor="search-input">Search Shows</label>
+      <label htmlFor="search-input" className="search-bar_label">
+        Search here:{" "}
+      </label>
       <input
         type="search"
         id="search-input"
