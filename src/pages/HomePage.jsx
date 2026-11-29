@@ -24,7 +24,7 @@ function HomePage() {
     return (
       <>
         <h1>Home</h1>
-        <p>Couldn't load the shows : {error}</p>
+        <p>Couldn't load shows: {error}</p>
       </>
     );
   }

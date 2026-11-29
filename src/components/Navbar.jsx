@@ -20,22 +20,18 @@ function NavBar() {
     navigate(url, { replace: pathname === "/explore" });
   }
   return (
-    <>
-      <nav className="navbar">
-        <section className="left-side">
-          <Link to="/" className="app-logo">
-            ShowHub
-          </Link>
-        </section>
-        <SearchBar value={query} onChange={handleSearch} />
-        <section className="right-side">
-          <NavLink to="/" end>
-            Home
-          </NavLink>
-          <NavLink to="/explore">Explore</NavLink>
-        </section>
-      </nav>
-    </>
+    <nav className="navbar">
+      <Link to="/" className="navbar_logo">
+        ShowHub
+      </Link>
+      <SearchBar value={query} onChange={handleSearch} />
+      <section className="navbar_links">
+        <NavLink to="/" end>
+          Home
+        </NavLink>
+        <NavLink to="/explore">Explore</NavLink>
+      </section>
+    </nav>
   );
 }
 export default NavBar;

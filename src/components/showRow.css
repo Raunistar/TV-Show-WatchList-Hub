@@ -1,3 +1,17 @@
+.show-row_header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 0.5rem;
+}
+.show-row_header a {
+  color: #b3b3b3;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+.show-row_header a:hover {
+  color: white;
+}
 .show-row_list {
   display: flex;
   gap: 10px;

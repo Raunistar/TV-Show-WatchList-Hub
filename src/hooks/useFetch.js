@@ -7,6 +7,8 @@ function useFetch(url) {
   useEffect(() => {
     const controller = new AbortController();
     async function load() {
+      setLoading(true);
+      setError(null);
       try {
         const response = await fetch(url, { signal: controller.signal });
         if (!response.ok) {

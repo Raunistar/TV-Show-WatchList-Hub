@@ -10,26 +10,26 @@
   z-index: 10;
 }
 
-.app-logo {
+.navbar_logo {
   color: #e50914;
   font-size: 1.5rem;
   font-weight: 700;
   text-decoration: none;
 }
 
-.right-side {
+.navbar_links {
   display: flex;
   gap: 1.5rem;
 }
 
-.right-side a {
+.navbar_links a {
   color: #b3b3b3;
   text-decoration: none;
   padding-bottom: 4px;
   border-bottom: 2px solid transparent;
 }
 
-.right-side a:hover {
+.navbar_links a:hover {
   color: white;
 }
 .navbar .search-bar {
