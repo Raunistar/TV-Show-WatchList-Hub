@@ -1,6 +1,7 @@
 import { getTopRated, getTopByGenre } from "../utils/showLists";
-import useShows from "../hooks/useShows";
+
 import ShowRow from "../components/ShowRow";
+import { useShowsContext } from "../context/ShowsContext";
 const GENRES = [
   "Drama",
   "Comedy",
@@ -11,7 +12,7 @@ const GENRES = [
   "Horror",
 ];
 function HomePage() {
-  const { loading, error, shows } = useShows();
+  const { loading, error, shows } = useShowsContext();
   if (loading) {
     return (
       <>

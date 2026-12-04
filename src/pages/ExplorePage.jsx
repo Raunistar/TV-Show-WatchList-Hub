@@ -1,9 +1,10 @@
 import ShowGrid from "../components/ShowGrid";
 import { useEffect } from "react";
 import { useSearchParams } from "react-router-dom";
-import useShows from "../hooks/useShows";
+
+import { useShowsContext } from "../context/ShowsContext";
 function ExplorePage() {
-  const { shows, loading, error } = useShows();
+  const { shows, loading, error } = useShowsContext();
 
   const [searchParams] = useSearchParams();
   const query = searchParams.get("q") ?? "";
