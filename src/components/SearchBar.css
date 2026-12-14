@@ -19,24 +19,27 @@
 } */
 .search-bar-input {
   padding: 10px 12px;
-  border: 1px solid #ccc;
+  border: 1px solid var(--border);
   border-radius: 6px;
+  background: var(--input-bg);
+  color: var(--text);
   font-size: 14px;
   outline: none;
 }
 
 .search-bar-input:focus {
-  border-color: #2563eb;
+  border-color: var(--focus);
 }
 
 #search-bar-clear {
   padding: 10px 14px;
   border: none;
   border-radius: 6px;
-  background-color: #e5e7eb;
+  background-color: var(--button-bg);
+  color: var(--text);
   cursor: pointer;
 }
 
 #search-bar-clear:hover {
-  background-color: #d1d5db;
+  background-color: var(--button-bg-hover);
 }

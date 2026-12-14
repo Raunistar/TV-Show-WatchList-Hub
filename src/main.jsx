@@ -4,12 +4,15 @@ import "./index.css";
 import App from "./App.jsx";
 import { ShowsProvider } from "./context/ShowsContext.jsx";
 import { BrowserRouter } from "react-router-dom";
+import { ThemeProvider } from "./context/ThemeContext.jsx";
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>
     <BrowserRouter>
       <ShowsProvider>
-        <App />
+        <ThemeProvider>
+          <App />
+        </ThemeProvider>
       </ShowsProvider>
     </BrowserRouter>
   </StrictMode>,

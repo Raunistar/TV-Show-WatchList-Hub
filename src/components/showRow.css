@@ -5,12 +5,12 @@
   margin-bottom: 0.5rem;
 }
 .show-row_header a {
-  color: #b3b3b3;
+  color: var(--muted);
   text-decoration: none;
   font-size: 0.9rem;
 }
 .show-row_header a:hover {
-  color: white;
+  color: var(--text-strong);
 }
 .show-row_list {
   display: flex;

@@ -3,15 +3,15 @@
   justify-content: space-between;
   align-items: center;
   padding: 1rem 1.5rem;
-  background: #141414;
-  border-bottom: 1px solid #222;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
   position: sticky;
   top: 0;
   z-index: 10;
 }
 
 .navbar_logo {
-  color: #e50914;
+  color: var(--accent);
   font-size: 1.5rem;
   font-weight: 700;
   text-decoration: none;
@@ -23,14 +23,14 @@
 }
 
 .navbar_links a {
-  color: #b3b3b3;
+  color: var(--muted);
   text-decoration: none;
   padding-bottom: 4px;
   border-bottom: 2px solid transparent;
 }
 
 .navbar_links a:hover {
-  color: white;
+  color: var(--text-strong);
 }
 .navbar .search-bar {
   flex: 1;
@@ -38,6 +38,18 @@
   margin: 0 1.5rem;
 }
 .navbar a.active {
-  color: white;
-  border-bottom: 2px solid #e50914;
+  color: var(--text-strong);
+  border-bottom: 2px solid var(--accent);
+}
+
+.theme_toggle-btn {
+  padding: 6px 12px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--button-bg);
+  color: var(--text);
+  cursor: pointer;
+}
+.theme_toggle-btn:hover {
+  background: var(--button-bg-hover);
 }

@@ -8,6 +8,7 @@ import {
 import SearchBar from "./SearchBar";
 
 import "./navbar.css";
+import ThemeToggle from "./ThemeToggle";
 function NavBar() {
   const [searchParams] = useSearchParams();
   const query = searchParams.get("q") ?? "";
@@ -30,6 +31,7 @@ function NavBar() {
           Home
         </NavLink>
         <NavLink to="/explore">Explore</NavLink>
+        <ThemeToggle />
       </section>
     </nav>
   );

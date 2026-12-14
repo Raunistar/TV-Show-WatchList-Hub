@@ -4,6 +4,37 @@
   box-sizing: border-box;
 }
 
+/* Theme colours: each name is a role. The theme switches by changing data-theme on <html>. */
+:root {
+  color-scheme: dark;
+  --bg: #0f1117;
+  --text: #e8eaf2;
+  --text-strong: #ffffff;
+  --muted: #b3b3b3;
+  --surface: #141414;
+  --border: #2a2d36;
+  --placeholder-bg: #333333;
+  --input-bg: #1b1e27;
+  --button-bg: #2a2d36;
+  --button-bg-hover: #3a3e4a;
+  --focus: #2563eb;
+  --accent: #e50914;
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+  --bg: #ffffff;
+  --text: #111827;
+  --text-strong: #000000;
+  --muted: #6b7280;
+  --surface: #f3f4f6;
+  --border: #d1d5db;
+  --placeholder-bg: #e5e7eb;
+  --input-bg: #ffffff;
+  --button-bg: #e5e7eb;
+  --button-bg-hover: #d1d5db;
+}
+
 body {
   margin: 0;
   font-family:
@@ -12,8 +43,8 @@ body {
     "Segoe UI",
     Roboto,
     sans-serif;
-  background: #0f1117;
-  color: #e8eaf2;
+  background: var(--bg);
+  color: var(--text);
 }
 
 .app {
