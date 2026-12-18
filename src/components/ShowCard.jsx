@@ -1,5 +1,7 @@
+import { useWatchlist } from "../context/WatchlistContext";
 import "./ShowCard.css";
 function ShowCard({ show, compact = false }) {
+  const { ids, toggleWatchlist } = useWatchlist();
   return (
     <article className="show-card">
       {show.posterUrl ? (
@@ -21,6 +23,13 @@ function ShowCard({ show, compact = false }) {
       <p className="show-card_rating">
         {show.rating ? show.rating.toFixed(1) : "Not Rated"}
       </p>
+      <button
+        type="button"
+        className="add-to-watchlist_btn"
+        onClick={() => toggleWatchlist(show.id)}
+      >
+        {ids.includes(show.id) ? "Remove" : "+"}
+      </button>
     </article>
   );
 }

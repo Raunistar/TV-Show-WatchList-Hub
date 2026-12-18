@@ -5,14 +5,17 @@ import App from "./App.jsx";
 import { ShowsProvider } from "./context/ShowsContext.jsx";
 import { BrowserRouter } from "react-router-dom";
 import { ThemeProvider } from "./context/ThemeContext.jsx";
+import { WatchlistProvider } from "./context/WatchlistContext.jsx";
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>
     <BrowserRouter>
       <ShowsProvider>
-        <ThemeProvider>
-          <App />
-        </ThemeProvider>
+        <WatchlistProvider>
+          <ThemeProvider>
+            <App />
+          </ThemeProvider>
+        </WatchlistProvider>
       </ShowsProvider>
     </BrowserRouter>
   </StrictMode>,

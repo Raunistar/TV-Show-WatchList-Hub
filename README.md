@@ -8,7 +8,7 @@ A TV show browsing and watchlist app built with React and Vite, using real data 
 - [x] Live search: filters by title as you type, ignoring case and extra spaces
 - [x] Real shows from the TVmaze API, with a reusable `useFetch` hook and a data-mapping layer
 - [x] Streaming-style home (Top 10 and genre rows), Explore page and routing
-- [ ] Dark mode and saved preferences
+- [x] Dark mode and saved preferences (Context + `useLocalStorage`)
 - [ ] Watchlist table with sorting and pagination
 - [ ] Genre filters, reviews, show details drawer, carousel
 
